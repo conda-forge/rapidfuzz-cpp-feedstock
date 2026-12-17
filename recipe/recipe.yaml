@@ -1,5 +1,5 @@
 context:
-  version: "3.4.0"
+  version: "4.0.0"
 
 package:
   name: rapidfuzz-cpp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/rapidfuzz/rapidfuzz-cpp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: "3a5883dfc160f8e28f9e9e8e9a43a279c13bf9ff9f40aaeb22d595e4f596c3a1"
+  sha256: "84af588f00752de6421fcf272f70b27191e04d6f83afc1ea45f2ded0a5b1e7e1"
 
 build:
   number: 0
